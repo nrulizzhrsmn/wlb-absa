@@ -5,7 +5,7 @@ This project focuses on analyzing employee feedback to understand sentiment acro
 
 The project is intentionally divided into **two main parts**:
 1. **Data preparation & analysis (Jupyter Notebook)**
-2. **Interactive application (Streamlit) for trsting the machine learning model**
+2. **Interactive application (Streamlit) for testing the machine learning model**
 
 This structure reflects a real-world workflow where exploratory analysis and model preparation are performed first, followed by deployment in an application layer.
 
